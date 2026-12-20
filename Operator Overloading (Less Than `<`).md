@@ -25,7 +25,22 @@ To write a Python program that demonstrates **operator overloading** by overload
 ---
 
 ## 💻 Program
+class Number:
+    def __init__(self, value):
+        self.value = value
 
+    def __lt__(self, other):
+        return self.value < other.value
+
+n1 = Number(10)
+n2 = Number(20)
+
+if n1 < n2:
+    print("10 is less than 20")
+else:
+    print("10 is greater than 20")
 ## Output
+<img width="575" height="318" alt="image" src="https://github.com/user-attachments/assets/f3411949-3b4e-4461-8db0-c49aeac81da7" />
 
 ## Result
+the program was successfully
